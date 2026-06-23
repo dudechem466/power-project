@@ -1,0 +1,12 @@
+{
+  "name": "POWERPLAY — 30-Day Protocol",
+  "short_name": "POWERPLAY",
+  "description": "A 30-day cricket performance protocol: strip trunk fat, keep muscle, build power and pace.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D0F13",
+  "theme_color": "#0D0F13",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
